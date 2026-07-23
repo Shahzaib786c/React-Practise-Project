@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Incr from "./Components/Incr";
 
 const App = () => {
   const [count, setCount] = useState(0);
@@ -7,7 +8,7 @@ const App = () => {
   };
   return (
     <div>
-      count={counter}
+      <Incr count={count} onClick={counter} />
     </div>
   );
 };
