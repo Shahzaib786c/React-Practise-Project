@@ -31,6 +31,9 @@ const App = () => {
   return (
     <div>
       {/* <Incr count={count} onClick={counter} /> */}
+      <Contact
+      
+      />
 
       <RouterProvider router={router} />
     </div>
